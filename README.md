@@ -129,11 +129,18 @@ The workflow in `.github/workflows/playwright.yml` runs the suite on:
 
 The workflow installs dependencies, installs Playwright browsers, runs the test suite, and uploads the HTML report.
 
-## Next Steps
+## Next Steps For This Repository
 
 - Add tags such as `@smoke`, `@regression`, and `@api`.
 - Add Allure reporting.
 - Add visual testing examples.
 - Add Docker execution.
-- Add a Selenium Grid repository for cross-browser execution.
-- Add Cypress and Appium repositories connected from the GitHub profile README.
+
+## Future Portfolio Repositories
+
+These items belong to separate repositories that can be linked from my GitHub profile README and future portfolio dashboard:
+
+- Selenium Java automation portfolio.
+- Cypress UI automation portfolio.
+- Appium mobile automation portfolio.
+- Selenium Grid cross-browser execution portfolio.
