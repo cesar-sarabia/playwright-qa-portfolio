@@ -1,0 +1,28 @@
+{
+  "name": "playwright-qa-portfolio",
+  "version": "1.0.0",
+  "description": "QA automation portfolio using Playwright, TypeScript, UI tests, API tests, reports, and CI.",
+  "private": false,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "qa-automation",
+    "e2e-testing",
+    "api-testing",
+    "typescript",
+    "portfolio"
+  ],
+  "author": "Cesar Sarabia",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^20.14.0"
+  }
+}
